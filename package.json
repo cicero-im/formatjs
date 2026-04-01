@@ -107,7 +107,7 @@
     "react-dom": "16 || 17 || 18 || 19",
     "regenerate": "^1.4.2",
     "regexpu-core": "^6.1.1",
-    "serialize-javascript": "^6.0.2",
+    "serialize-javascript": "^7.0.5",
     "syncpack": "^13.0.3",
     "test262-harness": "^10.0.0",
     "ts-loader": "^9.5.1",
